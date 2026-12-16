@@ -1,0 +1,144 @@
+<mxfile host="app.diagrams.net" agent="ChatGPT">
+  <diagram id="simple-retail-erd" name="Simple ER Diagram">
+    <mxGraphModel dx="715" dy="366" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="800" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=20;fontStyle=1;" value="SMART RETAIL MANAGEMENT SYSTEM&lt;br&gt;Simple ER Diagram" vertex="1">
+          <mxGeometry height="55" width="500" x="350" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ent_PERSON" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;align=center;verticalAlign=middle;" value="&lt;b&gt;PERSON&lt;/b&gt;&lt;br&gt;Person_ID (PK), Name, Phone, Email" vertex="1">
+          <mxGeometry height="70" width="180" x="500" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="ent_CUSTOMER" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;align=center;verticalAlign=middle;" value="&lt;b&gt;CUSTOMER&lt;/b&gt;&lt;br&gt;Customer_ID (PK), Address" vertex="1">
+          <mxGeometry height="70" width="180" x="220" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="ent_EMPLOYEE" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;align=center;verticalAlign=middle;" value="&lt;b&gt;EMPLOYEE&lt;/b&gt;&lt;br&gt;Employee_ID (PK), Job_Role" vertex="1">
+          <mxGeometry height="70" width="180" x="780" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="ent_CATEGORY" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;align=center;verticalAlign=middle;" value="&lt;b&gt;CATEGORY&lt;/b&gt;&lt;br&gt;Category_ID (PK), Category_Name" vertex="1">
+          <mxGeometry height="70" width="170" x="30" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="ent_PRODUCT" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;align=center;verticalAlign=middle;" value="&lt;b&gt;PRODUCT&lt;/b&gt;&lt;br&gt;Product_ID (PK), Name, Price, Stock_Qty" vertex="1">
+          <mxGeometry height="70" width="180" x="300" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="ent_SUPPLIER" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;align=center;verticalAlign=middle;" value="&lt;b&gt;SUPPLIER&lt;/b&gt;&lt;br&gt;Supplier_ID (PK), Name, Phone" vertex="1">
+          <mxGeometry height="70" width="170" x="30" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="ent_STORE" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;align=center;verticalAlign=middle;" value="&lt;b&gt;STORE&lt;/b&gt;&lt;br&gt;Store_ID (PK), Store_Name, Location" vertex="1">
+          <mxGeometry height="70" width="170" x="300" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="ent_SALES_ORDER" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;align=center;verticalAlign=middle;" value="&lt;b&gt;SALES_ORDER&lt;/b&gt;&lt;br&gt;Order_ID (PK), Order_Date, Status" vertex="1">
+          <mxGeometry height="70" width="190" x="570" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="ent_ORDER_ITEM" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;double=1;fontSize=12;align=center;verticalAlign=middle;" value="&lt;b&gt;ORDER_ITEM&lt;/b&gt; (weak)&lt;br&gt;Line_No, Quantity, Unit_Price" vertex="1">
+          <mxGeometry height="70" width="190" x="850" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="ent_PAYMENT" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;align=center;verticalAlign=middle;" value="&lt;b&gt;PAYMENT&lt;/b&gt;&lt;br&gt;Payment_ID (PK), Amount, Method" vertex="1">
+          <mxGeometry height="70" width="180" x="570" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="ent_AUDIT_LOG" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;align=center;verticalAlign=middle;" value="&lt;b&gt;AUDIT_LOG&lt;/b&gt;&lt;br&gt;Log_ID (PK), Action, Log_Date" vertex="1">
+          <mxGeometry height="70" width="190" x="850" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_ISA" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=11;" value="ISA" vertex="1">
+          <mxGeometry height="45" width="100" x="540" y="205" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_PLACES" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=11;" value="PLACES" vertex="1">
+          <mxGeometry height="45" width="100" x="400" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_HAS" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=11;" value="HAS" vertex="1">
+          <mxGeometry height="45" width="80" x="200" y="455" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_CONTAINS" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=11;" value="CONTAINS" vertex="1">
+          <mxGeometry height="45" width="100" x="770" y="455" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_FOR_PRODUCT" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=11;" value="FOR PRODUCT" vertex="1">
+          <mxGeometry height="45" width="110" x="500" y="535" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_PAID_BY" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=11;" value="PAID BY" vertex="1">
+          <mxGeometry height="45" width="100" x="600" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_RECORDS" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=11;" value="RECORDS" vertex="1">
+          <mxGeometry height="45" width="100" x="820" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_SUPPLIES" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=11;" value="SUPPLIES" vertex="1">
+          <mxGeometry height="50" width="110" x="200" y="555" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_APPROVES" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=11;" value="APPROVES" vertex="1">
+          <mxGeometry height="45" width="110" x="480" y="675" as="geometry" />
+        </mxCell>
+        <mxCell id="isa1" edge="1" parent="1" source="ent_PERSON" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;fontSize=11;" target="rel_ISA" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="isa2" edge="1" parent="1" source="rel_ISA" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;fontSize=11;" target="ent_CUSTOMER" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="isa3" edge="1" parent="1" source="rel_ISA" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;fontSize=11;" target="ent_EMPLOYEE" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="place1" edge="1" parent="1" source="ent_CUSTOMER" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;fontSize=11;" target="rel_PLACES" value="0..N">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="place2" edge="1" parent="1" source="rel_PLACES" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;fontSize=11;" target="ent_SALES_ORDER" value="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cat1" edge="1" parent="1" source="ent_CATEGORY" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;fontSize=11;" target="rel_HAS" value="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cat2" edge="1" parent="1" source="rel_HAS" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;fontSize=11;" target="ent_PRODUCT" value="many">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="order1" edge="1" parent="1" source="ent_SALES_ORDER" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;fontSize=11;" target="rel_CONTAINS" value="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="order2" edge="1" parent="1" source="rel_CONTAINS" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;fontSize=11;" target="ent_ORDER_ITEM" value="many">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="item1" edge="1" parent="1" source="ent_ORDER_ITEM" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;fontSize=11;" target="rel_FOR_PRODUCT" value="many">
+          <mxGeometry relative="1" x="0.9155" y="25" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="item2" edge="1" parent="1" source="rel_FOR_PRODUCT" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;fontSize=11;" target="ent_PRODUCT" value="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pay1" edge="1" parent="1" source="ent_SALES_ORDER" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;fontSize=11;" target="rel_PAID_BY" value="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pay2" edge="1" parent="1" source="rel_PAID_BY" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;fontSize=11;" target="ent_PAYMENT" value="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="audit1" edge="1" parent="1" source="ent_EMPLOYEE" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;fontSize=11;" target="rel_RECORDS" value="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="audit2" edge="1" parent="1" source="rel_RECORDS" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;fontSize=11;" target="ent_AUDIT_LOG" value="many">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sup1" edge="1" parent="1" source="ent_SUPPLIER" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;fontSize=11;" target="rel_SUPPLIES" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sup2" edge="1" parent="1" source="ent_PRODUCT" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;fontSize=11;" target="rel_SUPPLIES" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sup3" edge="1" parent="1" source="ent_STORE" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;fontSize=11;" target="rel_SUPPLIES" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="approve1" edge="1" parent="1" source="ent_EMPLOYEE" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;fontSize=11;" target="rel_APPROVES" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="approve2" edge="1" parent="1" source="rel_APPROVES" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;fontSize=11;" target="rel_SUPPLIES" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="note1" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;" value="PERSON is the parent of CUSTOMER and EMPLOYEE (ISA)." vertex="1">
+          <mxGeometry height="30" width="400" x="400" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="note2" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" value="SUPPLIES connects SUPPLIER + PRODUCT + STORE (ternary relationship)." vertex="1">
+          <mxGeometry height="30" width="520" x="20" y="735" as="geometry" />
+        </mxCell>
+        <mxCell id="note3" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" value="ORDER_ITEM depends on SALES_ORDER. EMPLOYEE approves the supply arrangement." vertex="1">
+          <mxGeometry height="30" width="600" x="550" y="735" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
